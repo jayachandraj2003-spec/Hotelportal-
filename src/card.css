@@ -1,0 +1,77 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-logo {
+  font-size: 2rem;
+}
+
+.save-btn {
+  background: none;
+  border: none;
+  color: #1a73e8;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.product-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+  color: #1a1a1a;
+}
+
+.brand-name {
+  font-weight: 600;
+  color: #444;
+  margin: 0;
+}
+
+.category-tag {
+  display: inline-block;
+  border: 1px solid #1a73e8;
+  color: #1a73e8;
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 0.8rem;
+  width: fit-content;
+}
+
+.price {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  margin: 4px 0 0;
+}
+
+.add-btn {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #1558b0;
+}
