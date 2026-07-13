@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./app.css";
+import "./App.css";
 import Navbar from "./navbar";
 import Card from "./card";
 import products from "./data";
