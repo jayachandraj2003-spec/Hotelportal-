@@ -1,5 +1,8 @@
 import { useState } from "react";
+<<<<<<< HEAD
 import { Routes, Route } from "react-router-dom";
+=======
+>>>>>>> 0e8ee0326b2bdc14cd32536be038a6356894917e
 import "./App.css";
 import Navbar from "./navbar";
 import Home from "./pages/Home";
