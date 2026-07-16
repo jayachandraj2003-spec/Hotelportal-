@@ -1,28 +1,22 @@
 import { useState } from "react";
-import "./app.css";
+import { Routes, Route } from "react-router-dom";
+import "./App.css";
 import Navbar from "./navbar";
-import Card from "./card";
-import products from "./data";
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 
 function App() {
   const [search, setSearch] = useState("");
 
-  const filtered = products.filter(
-    (p) =>
-      p.name.toLowerCase().includes(search.toLowerCase()) ||
-      p.brand.toLowerCase().includes(search.toLowerCase())
-  );
-
   return (
     <>
       <Navbar search={search} setSearch={setSearch} />
-      <div className="container">
-        {filtered.length > 0 ? (
-          filtered.map((p) => <Card key={p.id} {...p} />)
-        ) : (
-          <p className="no-result">No products found.</p>
-        )}
-      </div>
+      <Routes>
+        <Route path="/" element={<Home search={search} />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
     </>
   );
 }
